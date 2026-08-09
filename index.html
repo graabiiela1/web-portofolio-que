@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Veronica Grabiela Anabel Lay Wio | Portfolio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts for typography defined in config -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&amp;family=Chivo:ital,wght@0,100..900;1,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#dae2fd",
+                    "tertiary": "#e7bdb1",
+                    "primary-fixed-dim": "#bec6e0",
+                    "secondary-fixed": "#ffdada",
+                    "secondary-fixed-dim": "#ffb3b5",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "surface-container-lowest": "#080f14",
+                    "on-secondary-fixed": "#40000b",
+                    "on-error": "#690005",
+                    "surface-variant": "#2f353c",
+                    "on-tertiary-fixed": "#2c160e",
+                    "on-surface-variant": "#c6c6cd",
+                    "secondary-container": "#8e0f28",
+                    "inverse-surface": "#dde3eb",
+                    "on-surface": "#dde3eb",
+                    "outline-variant": "#45464d",
+                    "on-tertiary-container": "#9c796e",
+                    "on-secondary-container": "#ff989d",
+                    "surface-bright": "#333a40",
+                    "on-background": "#dde3eb",
+                    "on-secondary-fixed-variant": "#8e0f28",
+                    "error": "#ffb4ab",
+                    "surface-dim": "#0e141a",
+                    "tertiary-fixed-dim": "#e7bdb1",
+                    "primary-container": "#0f172a",
+                    "surface": "#0e141a",
+                    "surface-container": "#1a2026",
+                    "error-container": "#93000a",
+                    "surface-container-high": "#242b31",
+                    "on-primary": "#283044",
+                    "inverse-primary": "#565e74",
+                    "on-secondary": "#680018",
+                    "surface-container-highest": "#2f353c",
+                    "surface-container-low": "#161c22",
+                    "outline": "#909097",
+                    "surface-tint": "#bec6e0",
+                    "inverse-on-surface": "#2b3137",
+                    "background": "#0e141a",
+                    "on-primary-container": "#798098",
+                    "on-tertiary": "#442a22",
+                    "primary": "#bec6e0",
+                    "on-primary-fixed": "#131b2e",
+                    "on-tertiary-fixed-variant": "#5d4037",
+                    "tertiary-fixed": "#ffdbd0",
+                    "secondary": "#ffb3b5",
+                    "tertiary-container": "#27120b",
+                    "on-error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "48px",
+                    "margin-mobile": "16px",
+                    "gutter": "16px",
+                    "unit": "4px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Archivo Narrow"],
+                    "label-sm": ["JetBrains Mono"],
+                    "body-lg": ["Chivo"],
+                    "headline-xl": ["Archivo Narrow"],
+                    "display-lg": ["Archivo Narrow"],
+                    "label-bold": ["JetBrains Mono"],
+                    "headline-xl-mobile": ["Archivo Narrow"],
+                    "body-md": ["Chivo"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg": ["72px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "label-bold": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["32px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Base styles mapped to design guidance */
+        body {
+            background-color: theme('colors.surface-container-lowest');
+            color: theme('colors.on-surface');
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom scrollbar for industrial feel */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: theme('colors.surface-container-lowest'); border-left: 1px solid theme('colors.on-tertiary-fixed-variant'); }
+        ::-webkit-scrollbar-thumb { background: theme('colors.on-tertiary-fixed-variant'); }
+        ::-webkit-scrollbar-thumb:hover { background: theme('colors.secondary-container'); }
+
+        .machined-input {
+            background: theme('colors.surface');
+            border: 1px solid theme('colors.on-tertiary-fixed-variant');
+            transition: all 0.2s ease;
+        }
+        .machined-input:focus {
+            outline: none;
+            border-color: theme('colors.secondary-container');
+            box-shadow: 0 0 0 2px theme('colors.secondary-container');
+        }
+        
+        .chip-industrial {
+            border: 1px solid theme('colors.on-tertiary-fixed-variant');
+            background-color: transparent;
+        }
+
+        .industrial-card {
+            background-color: theme('colors.surface');
+            border: 1px solid theme('colors.on-tertiary-fixed-variant');
+        }
+
+        /* Carousel utilities */
+        .carousel-track {
+            transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 bg-background/95 backdrop-blur-sm border-b border-on-tertiary-fixed-variant">
+<div class="font-headline-lg text-headline-lg font-black text-secondary dark:text-secondary-fixed">
+            V.G.A.L.W
+        </div>
+<ul class="hidden md:flex gap-8 font-label-bold text-label-bold uppercase">
+<li><a class="text-secondary border-b-2 border-secondary pb-1 block hover:text-secondary-fixed-dim transition-colors" href="#hero">Hero</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-fixed-dim transition-colors block py-1" href="#about">About</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-fixed-dim transition-colors block py-1" href="#skills">Skills</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-fixed-dim transition-colors block py-1" href="#showcase">Showcase</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-fixed-dim transition-colors block py-1" href="#contact">Contact</a></li>
+</ul>
+<a class="hidden md:inline-block bg-secondary-container text-inverse-surface px-6 py-2 font-label-bold uppercase border border-secondary-container hover:bg-transparent hover:text-secondary-container transition-colors duration-75 active:scale-95" href="#contact">
+            Connect
+        </a>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[80px]"> <!-- Offset for fixed nav -->
+<!-- Hero Section -->
+<section class="min-h-[870px] flex items-center px-margin-mobile md:px-margin-desktop py-24 relative overflow-hidden" id="hero">
+<div class="max-w-container-max mx-auto w-full grid grid-cols-12 gap-gutter relative z-10">
+<div class="col-span-12 md:col-span-10 lg:col-span-8 flex flex-col items-start justify-center gap-8">
+<div class="chip-industrial px-3 py-1 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                        STATUS // ACTIVE_LEARNER
+                    </div>
+<h1 class="font-display-lg text-display-lg text-on-surface leading-none uppercase break-words">
+                        Veronica <br class="hidden md:block"/> Grabiela Anabel <br class="hidden md:block"/> Lay Wio
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl border-l-2 border-secondary-container pl-6 py-2">
+                        Pelajar SMA | Belajar HTML &amp; CSS. Architecting the structure of the web, one precise block at a time. Embracing the grit of early-stage development.
+                    </p>
+<div class="flex gap-4 pt-4">
+<a class="bg-secondary-container text-white px-8 py-4 font-label-bold text-label-bold uppercase hover:bg-surface-container-highest hover:text-secondary-container border border-secondary-container transition-all duration-300" href="#showcase">
+                            Inspect Work
+                        </a>
+<a class="border border-on-tertiary-fixed-variant text-on-surface px-8 py-4 font-label-bold text-label-bold uppercase hover:bg-on-tertiary-fixed-variant hover:text-white transition-all duration-300" href="#about">
+                            Initialize Profile
+                        </a>
+</div>
+</div>
+</div>
+<!-- Atmospheric Background Element -->
+<div class="absolute right-0 bottom-0 w-1/2 h-full opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 70% 80%, theme('colors.secondary-container') 0%, transparent 60%);"></div>
+</section>
+<!-- About Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low border-y border-on-tertiary-fixed-variant" id="about">
+<div class="max-w-container-max mx-auto grid grid-cols-12 gap-gutter items-start">
+<div class="col-span-12 md:col-span-4 mb-8 md:mb-0">
+<h2 class="font-headline-xl text-headline-xl text-secondary mb-4 uppercase">Identity</h2>
+<div class="w-12 h-1 bg-secondary-container"></div>
+</div>
+<div class="col-span-12 md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="industrial-card p-8">
+<span class="material-symbols-outlined text-secondary-container text-4xl mb-6 block" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-4">The Objective</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Currently navigating the foundational layers of the web as a high school student. The focus is strictly on understanding structure (HTML) and style (CSS) before moving to dynamic logic.
+                        </p>
+</div>
+<div class="industrial-card p-8">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-4xl mb-6 block">architecture</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-4">The Approach</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Treating code like masonry. Building solid, accessible, and semantic blocks. Adopting an industrial mindset where function dictates form, and precision is paramount.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop" id="skills">
+<div class="max-w-container-max mx-auto grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-4 mb-12 md:mb-0">
+<h2 class="font-headline-xl text-headline-xl text-secondary mb-4 uppercase">Capabilities</h2>
+<div class="w-12 h-1 bg-secondary-container"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-6">
+                        Metrics indicate current proficiency levels in core web technologies based on recent exercises and coursework.
+                    </p>
+</div>
+<div class="col-span-12 md:col-span-7 md:col-start-6 flex flex-col gap-8 justify-center">
+<!-- Skill Bar: HTML -->
+<div class="w-full">
+<div class="flex justify-between mb-2">
+<span class="font-label-bold text-label-bold text-on-surface uppercase tracking-widest">HTML5 (Structure)</span>
+<span class="font-label-sm text-label-sm text-secondary-container">75%</span>
+</div>
+<div class="w-full h-4 border border-on-tertiary-fixed-variant bg-surface p-[2px]">
+<div class="bg-secondary-container h-full w-[75%] transition-all duration-1000"></div>
+</div>
+</div>
+<!-- Skill Bar: CSS -->
+<div class="w-full">
+<div class="flex justify-between mb-2">
+<span class="font-label-bold text-label-bold text-on-surface uppercase tracking-widest">CSS3 (Style)</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant">60%</span>
+</div>
+<div class="w-full h-4 border border-on-tertiary-fixed-variant bg-surface p-[2px]">
+<div class="bg-on-tertiary-fixed-variant h-full w-[60%] transition-all duration-1000"></div>
+</div>
+</div>
+<!-- Skill Bar: Tooling -->
+<div class="w-full">
+<div class="flex justify-between mb-2">
+<span class="font-label-bold text-label-bold text-on-surface uppercase tracking-widest">Git / Terminal</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">30%</span>
+</div>
+<div class="w-full h-4 border border-on-tertiary-fixed-variant bg-surface p-[2px]">
+<div class="bg-surface-variant h-full w-[30%] transition-all duration-1000"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Showcase Section (Carousel) -->
+<section class="py-24 bg-surface-container-low border-y border-on-tertiary-fixed-variant overflow-hidden" id="showcase">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-12 flex justify-between items-end">
+<div>
+<h2 class="font-headline-xl text-headline-xl text-secondary mb-4 uppercase">Archive</h2>
+<div class="w-12 h-1 bg-secondary-container"></div>
+</div>
+<!-- Carousel Controls -->
+<div class="flex gap-4">
+<button aria-label="Previous Slide" class="w-12 h-12 border border-on-tertiary-fixed-variant flex items-center justify-center text-on-surface hover:bg-secondary-container hover:border-secondary-container hover:text-white transition-colors" id="prevSlide">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button aria-label="Next Slide" class="w-12 h-12 border border-on-tertiary-fixed-variant flex items-center justify-center text-on-surface hover:bg-secondary-container hover:border-secondary-container hover:text-white transition-colors" id="nextSlide">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="overflow-hidden w-full">
+<div class="carousel-track flex gap-gutter w-full" id="carouselTrack">
+<!-- Slide 1 -->
+<div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] flex-shrink-0 industrial-card group cursor-pointer relative overflow-hidden">
+<div class="h-48 w-full border-b border-on-tertiary-fixed-variant overflow-hidden">
+<img alt="Project 1 Screenshot" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-105" data-alt="A stark, minimalist web interface design focusing on typography and raw HTML structure. High contrast black and white with maroon accents. Urban, brutalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMMsDYOD1SOCMJXuCSdDI8A2rBQCBSGfVS-RkYnA8NzVMTiBmrm7xEPgzteXyDSgw1Cbl7PN-ZamqxUeoNTSbFSCygyzmLfvK5qPDWrHf502nlHee5bQoLu3LSXSpTZvwlZ2za8NNHViDaFoAYVsWePV_eWiFYh_62TzMwsGBz-eJuxBU6e1QyxZnr-6u6cTVP9n-Gx3HN3UhWty9a7CppEcPh0hj4R75geojcue2rnFoqs1VeZ1Q"/>
+</div>
+<div class="p-6">
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-2 font-mono">EX-01 // SEMANTIC_HTML</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-2 group-hover:text-secondary-container transition-colors">Semantic Document</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">A foundational exercise constructing a fully semantic HTML document without visual styling, focusing on hierarchy.</p>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] flex-shrink-0 industrial-card group cursor-pointer relative overflow-hidden">
+<div class="h-48 w-full border-b border-on-tertiary-fixed-variant overflow-hidden">
+<img alt="Project 2 Screenshot" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-105" data-alt="A dense, grid-based layout exercise showcasing CSS Grid capabilities. Monochromatic dark navy background with sharp brown structural lines and blocks of text. Technical, blueprint-like appearance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb2FQFajadB-Qmv6aCxMgGTGGbpjbtdyuA7w-wt4EFSMSgZbXSbuFpMLkxjYpiQK959_CAa9AsWFmLTqpERUiE2rdzmiGdmim0q1Bo4TIyJ9c6zxLQx5XBSFlGSFD9VGf-R2VfTuCymRoAlNCHPKIleJu5Yi2dGsH9jbqU3uJV4ue3VzpUfy5gfnUwQOwYL0zqR-554FS7vgxzu_BjilwnAuq2rtcCB6S3wNt_Egs4zf8vGHmOYOA"/>
+</div>
+<div class="p-6">
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-2 font-mono">EX-02 // CSS_GRID</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-2 group-hover:text-secondary-container transition-colors">Grid Blueprint</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Implementing complex 12-column layouts using CSS Grid to create dense, information-rich interfaces.</p>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] flex-shrink-0 industrial-card group cursor-pointer relative overflow-hidden">
+<div class="h-48 w-full border-b border-on-tertiary-fixed-variant overflow-hidden">
+<img alt="Project 3 Screenshot" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-105" data-alt="A macro shot of a digital component library showing buttons and input fields styled with neo-industrial design tokens. Dark backgrounds, sharp maroon outlines, and monospaced typography. Precision engineering feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7R0eFhNm5AIABX3iOmvdvJp1iAFZav73RMX2Is397I8AtPCD7HC8RKeGiph_c39LcQpkiFDayQOjBklFX_Q2nZMpiZ3M6aRIOz1MAHE5gS4-oeLYtJ1Xez22vNIXmqLHlLFwSiOUzsXFIQzUh1Fe-ohSPHUArlvPH3LNCmu_fntxLyKUzEV9-nYiNUOEmcuoxLANMKj-vFBEvv1rQHt_RkM9Oq1cCqUmybFJ2Ow251wt-4limDyY"/>
+</div>
+<div class="p-6">
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-2 font-mono">EX-03 // COMPONENT_STYLE</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-2 group-hover:text-secondary-container transition-colors">Style Tokens</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Translating raw design system tokens into reusable CSS variables and utility classes.</p>
+</div>
+</div>
+<!-- Slide 4 -->
+<div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] flex-shrink-0 industrial-card group cursor-pointer relative overflow-hidden">
+<div class="h-48 w-full border-b border-on-tertiary-fixed-variant flex items-center justify-center bg-surface-container-highest">
+<span class="material-symbols-outlined text-6xl text-on-tertiary-fixed-variant">terminal</span>
+</div>
+<div class="p-6">
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-2 font-mono">EX-04 // IN_PROGRESS</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-2 group-hover:text-secondary-container transition-colors">Pending...</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Currently compiling the next module focusing on responsive breakpoints and mobile adaptation.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop" id="contact">
+<div class="max-w-container-max mx-auto grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-6 mb-12 md:mb-0">
+<h2 class="font-display-lg text-display-lg text-on-surface uppercase leading-none mb-6">Initialize<br/>Protocol</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-8">
+                        Transmission lines are open for inquiries, feedback, or collaborative learning opportunities.
+                    </p>
+<div class="flex flex-col gap-4 font-label-bold text-label-bold uppercase">
+<a class="flex items-center gap-4 text-on-surface hover:text-secondary-container transition-colors" href="mailto:contact@example.com">
+<span class="material-symbols-outlined border border-on-tertiary-fixed-variant p-2">mail</span>
+                            vero.laywio@sys.local
+                        </a>
+<a class="flex items-center gap-4 text-on-surface hover:text-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined border border-on-tertiary-fixed-variant p-2">location_on</span>
+                            Sector 4, Urban Grid
+                        </a>
+</div>
+</div>
+<div class="col-span-12 md:col-span-6">
+<form class="flex flex-col gap-6" onsubmit="event.preventDefault();">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-2 block" for="sys_name">Identifier // Name</label>
+<input class="machined-input w-full p-4 font-body-md text-on-surface placeholder-outline-variant" id="sys_name" placeholder="Enter nomenclature" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-2 block" for="sys_signal">Signal // Email</label>
+<input class="machined-input w-full p-4 font-body-md text-on-surface placeholder-outline-variant" id="sys_signal" placeholder="Enter comm channel" type="email"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-2 block" for="sys_payload">Payload // Message</label>
+<textarea class="machined-input w-full p-4 font-body-md text-on-surface placeholder-outline-variant resize-none" id="sys_payload" placeholder="Enter transmission data" rows="4"></textarea>
+</div>
+<button class="bg-secondary-container text-white px-8 py-4 font-label-bold text-label-bold uppercase hover:bg-surface-container-highest hover:text-secondary-container border border-secondary-container transition-all duration-300 w-full md:w-auto self-start" type="submit">
+                            Transmit Data
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter bg-surface-container-low dark:bg-surface-container-lowest border-t border-on-tertiary-fixed-variant mt-auto">
+<div class="font-headline-xl text-headline-xl text-secondary mb-4 md:mb-0">
+            V.G.A.L.W
+        </div>
+<div class="font-label-sm text-label-sm text-on-surface text-center md:text-left order-3 md:order-2 mt-4 md:mt-0">
+            © 2024 Veronica Grabiela Anabel Lay Wio. Built with Neo-Industrial Precision.
+        </div>
+<ul class="flex gap-6 font-label-sm text-label-sm text-on-surface-variant order-2 md:order-3 uppercase">
+<li><a class="hover:text-primary-fixed transition-colors" href="#">GitHub</a></li>
+<li><a class="hover:text-primary-fixed transition-colors" href="#">LinkedIn</a></li>
+<li><a class="hover:text-primary-fixed transition-colors" href="#">Archive</a></li>
+</ul>
+</footer>
+<!-- Lightweight JS for Carousel -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const track = document.getElementById('carouselTrack');
+            const btnPrev = document.getElementById('prevSlide');
+            const btnNext = document.getElementById('nextSlide');
+            
+            if(!track || !btnPrev || !btnNext) return;
+
+            let currentIndex = 0;
+            
+            // Calculate how many items fit in view based on tailwind breakpoints
+            const getItemsPerView = () => {
+                if (window.innerWidth >= 1024) return 3; // lg
+                if (window.innerWidth >= 768) return 2;  // md
+                return 1; // mobile
+            };
+
+            const updateCarousel = () => {
+                const itemWidth = track.children[0].getBoundingClientRect().width;
+                const gap = 16; // gap-gutter is 16px
+                const moveAmount = (itemWidth + gap) * currentIndex;
+                track.style.transform = `translateX(-${moveAmount}px)`;
+            };
+
+            btnNext.addEventListener('click', () => {
+                const totalItems = track.children.length;
+                const itemsPerView = getItemsPerView();
+                const maxIndex = Math.max(0, totalItems - itemsPerView);
+                
+                if (currentIndex < maxIndex) {
+                    currentIndex++;
+                    updateCarousel();
+                }
+            });
+
+            btnPrev.addEventListener('click', () => {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                    updateCarousel();
+                }
+            });
+
+            // Handle resize to fix positioning
+            window.addEventListener('resize', () => {
+                const totalItems = track.children.length;
+                const itemsPerView = getItemsPerView();
+                const maxIndex = Math.max(0, totalItems - itemsPerView);
+                if (currentIndex > maxIndex) {
+                    currentIndex = maxIndex;
+                }
+                updateCarousel();
+            });
+        });
+    </script>
+</body></html>
